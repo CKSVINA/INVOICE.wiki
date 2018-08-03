@@ -1,7 +1,7 @@
 Hóa đơn điện tử là gì? Vì sao hôm nay tôi đưa ra chủ đề này vì cơ bản là hóa đơn điện tử là 1 loại hóa đơn rất mới đối với nhiều người trong đó có bộ phận kế toán doanh nghiệp, chủ doanh nghiệp nó mới bởi vì nó lạ lẫm hầu hết với doanh nghiệp vừa và nhỏ ở Việt Nam.
 Vậy hóa đơn được định nghĩa như thế nào? trên mạng internet thì có rất nhiều định nghĩa khác về câu từ nhưng điều giống nhau về ý nghĩa. Hôm nay CKSVINA sẽ định nghĩa theo cách hiểu của mình về nó " **Hóa đơn điện tử là một loại hóa đơn dưới dạng tập tin được cơ quan thuế Việt Nam quản lý dùng để là làm chứng từ mua bán trao đổi hàng hóa, cung ứng dịch vụ, được khởi tạo, lập giữa các đơn vị và được lưu trữ trên máy tính bằng các file mềm có thể, quản lý và duy chuyển trên hệ thống internet**
 ![Hóa đơn điện tử là gì](https://4.bp.blogspot.com/-eE6IXWhC-W4/W0_wbm_tlWI/AAAAAAAAAD0/k8wY2V32I8wa_nTF_IvgUYKC_FxW2-wHwCLcBGAs/s1600/h%25C3%25B3a%2B%25C4%2591%25C6%25A1n%2B%25C4%2591i%25E1%25BB%2587n%2Bt%25E1%25BB%25AD%2Bl%25C3%25A0%2Bg%25C3%25AC.png)
-## Vậy doanh nghiệp sử dụng có lợi ích gì? 
+## Vậy doanh nghiệp sử dụng hóa đơn điện tử có lợi ích gì? 
 **Ưu điểm của việc sử dụng hóa đơn điện tử**
 
 1/ Xét về phương diện Doanh nghiệp
