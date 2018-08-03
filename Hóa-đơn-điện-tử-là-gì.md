@@ -16,3 +16,4 @@ Tuy nhiên chúng ta nêu ra phương diện ưu điểm của hóa đơn điệ
 + Đa phần doanh nghiệp hiện nay là doanh nghiệp nhỏ và siêu nhỏ nên không có bộ phận kế toán của công ty mà chủ yếu sử dụng kế toán dịch vụ là nhiều
 + Phần mề kế toán hiện tại chưa thích ứng với phần mềm hóa đơn điện tử
 Việc sử dụng hóa đơn điện tử sẽ được áp dụng nhưng phải có lộ trình, không phải một sớm 1 chiều mà làm ngay được trên là định nghĩa hóa đơn điện tử là gì và ưu nhược điểm của việc sử dụng hóa đơn điện tử
+https://chukydientuhcm.blogspot.com/2018/07/hoa-don-dien-tu-la-gi.html
