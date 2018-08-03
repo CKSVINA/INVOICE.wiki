@@ -13,7 +13,7 @@ Thời buổi kinh tế thị trường công nghệ 4.0 để Việt Nam hội 
 Đối với những đơn vị phát sinh nhiều hóa đơn chứng từ thì tới kỳ mỗi lần tới giai đoạn khai báo thuế theo tháng, quý và theo năm, việc kiểm tra hóa đơn có được toàn vẹn hay mất mát gì hay không là một chuyện rất mất thời gian cơ quan thuế phải kiểm tra từng tờ hóa đơn, cho dù vậy cũng được đi nhưng nếu nhỡ thuế kiểm tra bị thiếu mất mát thì doanh nghiệp lại bị phạt, ảnh hưởng rất nhiều vần đề của doanh nghiệp và cơ quan thuế...
 Tuy nhiên chúng ta nêu ra phương diện ưu điểm của hóa đơn điện tử thì bên cạnh cũng có nhược điểm của nó
 ## Nhược điểm của hóa đơn điện tử hiện nay
-- Vì hóa đơn điện tử nó mới nên có nhược điểm như sau: 
+Vì hóa đơn điện tử nó mới nên có nhược điểm như sau: 
 + Kế toán chưa kịp thích ứng, 
 + Đa phần doanh nghiệp hiện nay là doanh nghiệp nhỏ và siêu nhỏ nên không có bộ phận kế toán của công ty mà chủ yếu sử dụng kế toán dịch vụ là nhiều
 + Phần mề kế toán hiện tại chưa thích ứng với phần mềm hóa đơn điện tử
